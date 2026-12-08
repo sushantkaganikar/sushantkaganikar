@@ -1,16 +1,38 @@
-## Hi there 👋
+# Hi, I'm Sushant Kaganikar 👋
 
-<!--
-**sushantkaganikar/sushantkaganikar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Data Analyst | Python | SQL | Excel | Power BI
 
-Here are some ideas to get you started:
+I am passionate about working with data, identifying patterns, solving business problems, and creating meaningful insights through data analysis.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently, I am building my skills in Data Analytics and looking for opportunities to apply my technical and analytical knowledge.
+
+## 🛠️ Technical Skills
+
+- **Programming:** Python
+- **Python Libraries:** Pandas, NumPy, Matplotlib, Seaborn
+- **Database:** SQL, MySQL
+- **Data Visualization:** Power BI
+- **Microsoft Excel:** Pivot Tables, XLOOKUP, Data Cleaning
+- **Analytics:** Exploratory Data Analysis (EDA), Data Cleaning
+
+## 📊 Projects
+
+### 1. Sales Performance Analysis
+- Analyzed sales data using Python and Excel.
+- Performed data cleaning and exploratory data analysis.
+- Created an interactive Power BI dashboard.
+
+### 2. Renault Service Centre Analysis
+- Analyzed simulated business data using Python, MySQL, Excel and Power BI.
+- Evaluated estimated service demand and operating costs.
+- Developed an interactive dashboard for business analysis.
+
+## 🎯 Career Objective
+
+Seeking opportunities as a Data Analyst where I can use my analytical, technical and problem-solving skills to support data-driven business decisions.
+
+## 📫 Connect with me
+
+- LinkedIn: www.linkedin.com/in/sushantkaganikar
+- GitHub: https://github.com/sushantkaganikar
+
