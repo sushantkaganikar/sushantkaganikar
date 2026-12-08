@@ -17,12 +17,12 @@ Currently, I am building my skills in Data Analytics and looking for opportuniti
 
 ## 📊 Projects
 
-### 1. Sales Performance Analysis
+### 1. [Sales Performance Analysis](https://github.com/sushantkaganikar/Sales-Performance-Analysis)
 - Analyzed sales data using Python and Excel.
 - Performed data cleaning and exploratory data analysis.
 - Created an interactive Power BI dashboard.
 
-### 2. Renault Service Centre Analysis
+### 2. [Renault Service Centre Analysis](https://github.com/sushantkaganikar/Renault-Service-Centre-Analysis)S
 - Analyzed simulated business data using Python, MySQL, Excel and Power BI.
 - Evaluated estimated service demand and operating costs.
 - Developed an interactive dashboard for business analysis.
