@@ -30,7 +30,7 @@ Currently, I am strengthening my analytical skills through practical projects us
 - Explored estimated service demand, customer willingness, and operating costs.
 - Developed a Power BI dashboard to present business analysis.
   
-Note: Renault project uses simulated data. Findings are estimates, not actual customer research.- 
+Note: Renault project uses simulated data. Findings are estimates, not actual customer research.
 
 ## 🎯 Career Objective
 
