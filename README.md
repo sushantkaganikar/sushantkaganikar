@@ -2,9 +2,11 @@
 
 ### Aspiring Data Analyst | Python | SQL | Excel | Power BI
 
-I am passionate about working with data, identifying patterns, solving business problems, and creating meaningful insights through data analysis.
+I am an aspiring Data Analyst with hands-on experience in data analysis, data cleaning, exploratory data analysis, and dashboard development.
 
-Currently, I am building my skills in Data Analytics and looking for opportunities to apply my technical and analytical knowledge.
+I enjoy exploring datasets, identifying trends, solving business problems, and presenting insights through meaningful visualizations.
+
+Currently, I am strengthening my analytical skills through practical projects using Python, SQL, Excel, and Power BI
 
 ## 🛠️ Technical Skills
 
@@ -13,23 +15,26 @@ Currently, I am building my skills in Data Analytics and looking for opportuniti
 - **Database:** SQL, MySQL
 - **Data Visualization:** Power BI
 - **Microsoft Excel:** Pivot Tables, XLOOKUP, Data Cleaning
-- **Analytics:** Exploratory Data Analysis (EDA), Data Cleaning
+- **Analytics:** Exploratory Data Analysis (EDA), Data Cleaning,Descriptive Statistics
 
 ## 📊 Projects
 
 ### 1. [Sales Performance Analysis](https://github.com/sushantkaganikar/Sales-Performance-Analysis)
 - Analyzed sales data using Python and Excel.
 - Performed data cleaning and exploratory data analysis.
-- Created an interactive Power BI dashboard.
+- Evaluated sales performance across regions, categories, salespersons, and months.
+- Developed an interactive Power BI dashboard.
 
 ### 2. [Renault Service Centre Analysis](https://github.com/sushantkaganikar/Renault-Service-Centre-Analysis)
-- Analyzed simulated business data using Python, MySQL, Excel and Power BI.
-- Evaluated estimated service demand and operating costs.
-- Developed an interactive dashboard for business analysis.
+- Analyzed simulated 2021 business data using Python, MySQL, Excel, and Power BI.
+- Explored estimated service demand, customer willingness, and operating costs.
+- Developed a Power BI dashboard to present business analysis.
+  
+Note: Renault project uses simulated data. Findings are estimates, not actual customer research.- 
 
 ## 🎯 Career Objective
 
-Seeking opportunities as a Data Analyst where I can use my analytical, technical and problem-solving skills to support data-driven business decisions.
+Seeking opportunities in Data Analytics where I can apply my technical, analytical, and problem-solving skills to generate business insights and support data-driven decisions.
 
 ## 📫 Connect with me
 
