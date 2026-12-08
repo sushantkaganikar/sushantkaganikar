@@ -22,7 +22,7 @@ Currently, I am building my skills in Data Analytics and looking for opportuniti
 - Performed data cleaning and exploratory data analysis.
 - Created an interactive Power BI dashboard.
 
-### 2. [Renault Service Centre Analysis](https://github.com/sushantkaganikar/Renault-Service-Centre-Analysis)S
+### 2. [Renault Service Centre Analysis](https://github.com/sushantkaganikar/Renault-Service-Centre-Analysis)
 - Analyzed simulated business data using Python, MySQL, Excel and Power BI.
 - Evaluated estimated service demand and operating costs.
 - Developed an interactive dashboard for business analysis.
